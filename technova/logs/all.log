@@ -1,0 +1,2 @@
+/bin/bash
+ls: cannot access '/fake/path/test': No such file or directory

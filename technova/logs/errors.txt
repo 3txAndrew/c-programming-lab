@@ -1,0 +1,2 @@
+[2025-09-12 10:02] Frank: ERROR: service crashed at module-x.
+[2025-09-12 10:18] Charlie: ERROR: invalid regex in parser.
